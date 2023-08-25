@@ -1,4 +1,4 @@
-Wiki Progress Page
+
 In Progress:
 Setting Up Kubernetes Cluster On-Premises with Rancher
 We are currently documenting the process of manually setting up a Kubernetes cluster on-premises using the Rancher tool. This section will provide a comprehensive guide on each step of the setup process, from installing the necessary components to configuring the cluster.
